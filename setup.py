@@ -25,9 +25,9 @@ def get_requirements(file_path:str)->List[str]:
 setup(
     name = 'mlproject_regression',
     version= '0.0.1',
-    author='Utkarsh Gaikwad',
-    author_email='gaikwadujg@gmail.com',
+    author='Suman Sahu',
+    author_email='sumansahu9165@gmail.com',
     packages = find_packages(where="src"),
     package_dir={"": "src"},
-    install_requires = get_requirements('Studentmlprojectregression-main/requirements.txt')
+    install_requires = get_requirements('requirements.txt')
 )

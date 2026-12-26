@@ -2,9 +2,7 @@ from flask import Flask, request, render_template,jsonify
 from flask_cors import CORS,cross_origin
 from src.pipeline.predict_pipeline import CustomData, PredictPipeline
 
-application = Flask(__name__)
-
-app = application
+app = Flask(__name__)
 
 @app.route('/')
 @cross_origin()
