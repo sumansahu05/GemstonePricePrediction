@@ -1,0 +1,13 @@
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
+ipykernel
+catboost
+xgboost
+dill
+Flask
+Flask-CORS
+lime
+#-e .
